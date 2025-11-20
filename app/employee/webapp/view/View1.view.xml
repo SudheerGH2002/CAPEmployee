@@ -1,0 +1,7 @@
+<mvc:View xmlns:smarttable="sap.ui.comp.smarttable" controllerName="employee.controller.View1"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    <Page id="page" title="{i18n>title}">
+        <smarttable:SmartTable entitySet="Employees" enableAutoBinding="true" initiallyVisibleFields="ID,employeeNumber,firstName,lastName,email"></smarttable:SmartTable>
+    </Page>
+</mvc:View>
